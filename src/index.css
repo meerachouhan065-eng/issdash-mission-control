@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #000000;
+  --panel: #070707;
+  --panel2: #0c0e10;
+  --line: #1a1d20;
+  --line2: #24282c;
+  --text: #f2f4f6;
+  --muted: #899098;
+  --dim: #7b838b;
+  --alt: #3d8bff;
+  --spd: #ff7a29;
+  --vs: #2ec46b;
+  --g: #ff4d6a;
+  --mach: #af4dff;
+  --pred: #4a545e;
+  --grid: #121417;
+  --nom: #3a4046;
+  --ok: #2ec46b;
+  --warn: #ffb020;
+  --bad: #ff4d4d;
+  --mapbg: #060708;
+  --scrim: rgba(0, 0, 0, .66);
+  --mono: 'D-DIN', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --sans: 'D-DIN', Inter, system-ui, -apple-system, sans-serif;
+  --head: 'D-DIN Bold', 'D-DIN', Inter, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body, #root {
+  height: 100%; width: 100%; margin: 0; padding: 0;
+  background-color: var(--bg); color: var(--text);
+  font-family: var(--sans); overflow: hidden;
+}
+.tabular-nums { font-variant-numeric: tabular-nums; }
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--line2); border-radius: 1px; }
+::-webkit-scrollbar-thumb:hover { background: var(--dim); }
+.stardash-grid-bg {
+  background-image: linear-gradient(to right, color-mix(in srgb, var(--grid) 88%, transparent) 1px, transparent 1px), linear-gradient(to bottom, color-mix(in srgb, var(--grid) 88%, transparent) 1px, transparent 1px);
+  background-size: 160px 160px;
+}
+.stardash-dashed-bg {
+  background-image: repeating-linear-gradient(0deg, color-mix(in srgb, var(--line2) 70%, transparent), color-mix(in srgb, var(--line2) 70%, transparent) 6px, transparent 6px, transparent 12px), repeating-linear-gradient(90deg, color-mix(in srgb, var(--line2) 70%, transparent), color-mix(in srgb, var(--line2) 70%, transparent) 6px, transparent 6px, transparent 12px);
+}
+.leaflet-container { background: var(--mapbg) !important; font-family: var(--mono) !important; }
+.leaflet-control-attribution { background: rgba(0, 0, 0, 0.8) !important; color: #71717a !important; font-size: 9px !important; }
+.leaflet-control-attribution a { color: #a1a1aa !important; }
+.font-display { font-family: var(--head); }
+
+/* Keep the existing utility markup, but route the mission UI through the
+   tighter InSpace/Stardash token palette. */
+[class~="bg-[#040507]"] { background-color: var(--panel) !important; }
+[class~="bg-[#040406]"] { background-color: var(--panel) !important; }
+[class~="bg-[#050608]"] { background-color: var(--panel) !important; }
+[class~="bg-[#07080A]"] { background-color: var(--panel2) !important; }
+[class~="bg-[#010203]"] { background-color: var(--mapbg) !important; }
+[class~="border-[#1A1C22]"] { border-color: var(--line) !important; }
+[class~="border-[#111317]"] { border-color: var(--line) !important; }

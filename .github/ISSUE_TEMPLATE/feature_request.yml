@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement for ISSDash
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to add?
+      description: Explain the mission-control use case and the desired behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
